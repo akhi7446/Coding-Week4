@@ -1,0 +1,14 @@
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\bin\Debug\net8.0\Question 10.exe
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\bin\Debug\net8.0\Question 10.deps.json
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\bin\Debug\net8.0\Question 10.runtimeconfig.json
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\bin\Debug\net8.0\Question 10.dll
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\bin\Debug\net8.0\Question 10.pdb
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.AssemblyInfoInputs.cache
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.AssemblyInfo.cs
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.csproj.CoreCompileInputs.cache
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.dll
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\refint\Question 10.dll
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.pdb
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\Question 10.genruntimeconfig.cache
+C:\Users\aakas\OneDrive\Desktop\Week 4 Coding Assessmet\3rd Question\Answers\Question 10\obj\Debug\net8.0\ref\Question 10.dll

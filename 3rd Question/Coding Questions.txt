@@ -1,0 +1,37 @@
+Q.3 Write JavaScript code to display table from 2 to 10
+
+Q.4 Write JavaScript code to check whether a number is prime or not
+
+Q.5 Write a function in Sql that will take a sentence and will count number of words in them 
+
+Q. 6 Implement Queue using Linked List with Operations Insert(int data),Delete(), front , rear variable
+
+Q.7 Create a table Worker with following columns
+Worker
+WORKER_ID INT,
+	FIRST_NAME CHAR(25),
+	LAST_NAME CHAR(25),
+	SALARY int,
+	JOINING_DATE DATETIME,
+	DEPARTMENT CHAR(25)
+
+where in WORKER_ID  is primary key,
+FIRST_NAME  should not allow nulls
+SALARY should be in range 10000 to 25000
+dept can be only HR Sales Accts and IT
+
+
+Q. 8 
+Create a table employee with the following structure
+
+ employee id
+ name
+ exp
+ salary
+ departmentName
+Make a procedure to insert and update records in the employee table in one procedure
+User should get a message whether record is added or updated 
+
+Q. 9 Write a stored procedure in Sql to delete records from Employee table
+
+Q.10  Implement Stack using Linked List with Operations Push(int data),Pop(), top variable
